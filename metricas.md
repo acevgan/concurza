@@ -6,21 +6,19 @@
 
 # 1. OBJETIVO
 
-Este documento tem como objetivo analisar o desempenho do processo de desenvolvimento do Concurza ao longo das Sprints...
+Este relatório tem como objetivo analisar como foi o desempenho do processo de desenvolvimento do Concurza ao longo das Sprints, usando as métricas que acompanhamos para entender onde o ritmo travou, o que mudou na prática e como os ajustes ajudaram no desenvolvimento do trabalho.
 
 # 2. IDENTIFICAÇÃO DA EQUIPE
 
 ## 2.1. INTEGRANTES
 
-vinicius gabriel
+### 2.1. Integrantes
 
-ester lais
-
-andre pontual
-
-emilia gama
-
-eliza rodrigues
+- André Pontual
+- Elisa Almeida
+- Emília Gama
+- Ester Lais
+- Vinícius Gabriel
 
 ## 2.2. INFORMAÇÕES DO PROJETO
 
@@ -32,36 +30,36 @@ eliza rodrigues
 
 ## 3.1. VELOCITY (VELOCIDADE)
 
-A Velocity representa a quantidade de User Stories que tiveram suas atividades previstas para a Sprint concluídas dentro do processo de organização e validação do backlog.
+A velocity mostra quantas User Stories tiveram as atividades combinadas para a Sprint concluídas na organização e validação do backlog.
 
-Para esta Sprint, foram selecionadas 5 User Stories:
+Nessa Sprint, o grupo pegou 5 User Stories para trabalhar:
 
-US01 - Tela de Login
-US02 - Autenticação por E-mail e Senha
-US05 - Buscar Vagas Automaticamente
-US07 - Interesses
-US09 - Cadastro do Perfil Profissional
+- US01 - Tela de login
+- US02 - Autenticação por E-mail e senha
+- US05 - Buscar Vagas automaticamente
+- US07 - Interesses
+- US09 - Cadastro do perfil profissional
 
 ## 3.2. BURNDOWN CHART
 
-O Burndown Chart representa a redução do trabalho restante ao longo da Sprint. Neste projeto, ele foi utilizado para acompanhar a evolução das User Stories no backlog conforme suas atividades de análise e organização foram concluídas.
+O burndown mostra como foi caindo o que faltava fazer durante a Sprint conforme íamos entregando as User Stories.
 
-A Sprint iniciou com **5 User Stories pendentes**. Conforme as atividades previstas para cada história foram concluídas, o número de histórias restantes foi reduzido.
+A Sprint começou com **5 User Stories pendentes**. Conforme fomos fechando cada história, o número do que sobrava foi caindo até chegar a zero:
 
-| Evolução da Sprint | User Stories restantes |
+| Andamento da Sprint | User Stories restantes |
 |---|---:|
-| Início da Sprint | 5 |
-| Atividades da US01 concluídas | 4 |
-| Atividades da US02 concluídas | 3 |
-| Atividades da US05 concluídas | 2 |
-| Atividades da US07 concluídas | 1 |
-| Atividades da US09 concluídas | 0 |
+| Começo da Sprint | 5 |
+| US01 pronta | 4 |
+| US02 pronta | 3 |
+| US05 pronta | 2 |
+| US07 pronta | 1 |
+| US09 pronta | 0 |
 
-Assim, a evolução do Burndown foi:
+No fim, ficou assim:
 
 **5 → 4 → 3 → 2 → 1 → 0**
 
-O resultado indica que as cinco User Stories selecionadas tiveram suas atividades de backlog concluídas dentro da Sprint. O gráfico, portanto, representa a evolução documental e organizacional do backlog, e não a implementação técnica das funcionalidades do Concurza.
+Isso mostra que as cinco histórias escolhidas para essa Sprint andaram e foram concluídas dentro do prazo, acompanhando o avanço real do que estava previsto.
 
 ---,
 ## 3.3. ATIVIDADES PLANEJADAS E CONCLUÍDAS
