@@ -42,9 +42,9 @@ Nessa Sprint, o grupo pegou 5 User Stories para trabalhar:
 
 ## 3.2. BURNDOWN CHART
 
-O burndown mostra como foi caindo o que faltava fazer durante a Sprint conforme íamos entregando as User Stories.
+O burndown mostra como foi caindo o que faltava fazer durante a Sprint conforme cada item combinado avançava na organização do backlog, e não a entrega de código ou incremento pronto do produto.
 
-A Sprint começou com **5 User Stories pendentes**. Conforme fomos fechando cada história, o número do que sobrava foi caindo até chegar a zero:
+A Sprint começou com **5 User Stories pendentes**. Conforme cada história foi concluída nessa etapa de estruturação, o que sobrava caiu até chegar a zero:
 
 | Andamento da Sprint | User Stories restantes |
 |---|---:|
@@ -57,50 +57,43 @@ A Sprint começou com **5 User Stories pendentes**. Conforme fomos fechando cada
 
 No fim, ficou assim:
 
-**5 → 4 → 3 → 2 → 1 → 0**
+5 -> 4 -> 3 -> 2 -> 1 -> 0
 
-Isso mostra que as cinco histórias escolhidas para essa Sprint andaram e foram concluídas dentro do prazo, acompanhando o avanço real do que estava previsto.
+Isso mostra que as cinco histórias escolhidas para essa Sprint avançaram dentro do prazo nessa etapa de planejamento e organização do backlog, sem representar implementação concluída do sistema.
 
 ---,
 ## 3.3. ATIVIDADES PLANEJADAS E CONCLUÍDAS
 
-### in progress
-US15 - Aba de Notícias
+### Em andamento
+- US15 - Aba de Notícias
+- US12 - Página "For You"
 
-US12 - Página "For You"
-### done
-US04 - Login Social (Google / Apple)
-
-Bots de vagas
-
-US06 - Alerta de vagas
-
-US08 - Favoritos
+### Concluídas
+- US04 - Login Social (Google / Apple)
+- Bots de vagas
+- US06 - Alerta de vagas
+- US08 - Favoritos
 
 ## 3.4. IMPEDIMENTOS IDENTIFICADOS
 
-W.I.P
+Em andamento (W.I.P) — sem impedimentos extras registrados até o momento.
 
 ## 3.5. ORGANIZAÇÃO E GERENCIAMENTO DO BACKLOG
 
-O gerenciamento do backlog do projeto Concurza foi realizado por meio do GitHub, utilizando Issues para organizar e documentar as User Stories.
+Organizamos o backlog do Concurza pelo GitHub usando Issues para registrar e acompanhar as User Stories.
 
-O projeto possui 15 histórias de usuário, todas acompanhadas de critérios de aceitação e definição de prioridade.
+Ao todo, o projeto conta com 15 histórias de usuário, todas com critérios de aceitação e prioridade definida. Para organizar o que vinha primeiro, usamos a classificação MoSCoW:
 
-Para estabelecer a ordem de importância das funcionalidades, foi utilizada a técnica MoSCoW, dividindo os requisitos em quatro categorias:
+- **Must Have:** o que é essencial para o produto funcionar.
+- **Should Have:** importante para ajudar bastante, mas não trava o início.
+- **Could Have:** coisas extras ou desejáveis para depois.
+- **Won't Have:** o que ficou fora do escopo atual.
 
-- Must Have: funcionalidades essenciais para o funcionamento do produto.
-- Should Have: funcionalidades importantes, mas que não impedem o funcionamento inicial do sistema.
-- Could Have: funcionalidades desejáveis, que podem ser implementadas posteriormente.
-- Won't Have: funcionalidades que não serão contempladas no escopo atual.
-
-Também foram identificadas dependências entre as histórias, permitindo compreender quais funcionalidades necessitam de outras para funcionar adequadamente.
-
-A organização do backlog contribuiu para estabelecer prioridades, visualizar a estrutura do produto e orientar o planejamento das atividades.
+Também mapeamos o que faltava entre as histórias para entender o que precisava sair antes de outra função rodar bem. Isso ajudou a deixar as prioridades mais claras e a guiar o planejamento do grupo.
 
 # 4. DADOS COLETADOS NAS SPRINTS
 
-A coleta de dados do projeto Concurza apresentou limitações devido à ausência de registros completos e padronizados durante todas as Sprints. Dessa forma, foram mantidas apenas as informações disponíveis, enquanto os dados não registrados foram identificados como tal.
+Aqui entra o que a gente conseguiu juntar dos números de cada Sprint. A ideia da tabela é mostrar o que foi planejado e entregue (pontos e tarefas) e se houve algum bloqueio no meio do caminho (impedimentos).
 
 | Métrica | Sprint 1 | Sprint 2 | Sprint 3 | Sprint 4 |
 |---|---:|---:|---:|---:|
@@ -111,119 +104,120 @@ A coleta de dados do projeto Concurza apresentou limitações devido à ausênci
 | Tarefas pendentes | 0 | Não registrado | Não registrado | Não registrado |
 | Impedimentos | 1 | Não registrado | Não registrado | Não registrado |
 
-Os dados disponíveis indicam que, na primeira Sprint, foram registrados quatro pontos planejados e quatro pontos concluídos. Entretanto, não existem informações suficientes para confirmar a evolução das métricas nas Sprints seguintes.
-
-Também não houve um acompanhamento sistemático das tarefas ao longo de todo o período. Por esse motivo, a tabela apresenta as informações efetivamente disponíveis, sem estimar ou atribuir valores às atividades que não tiveram seus dados registrados.
+Na Sprint 1 entrou registro de 4 pontos planejados, 4 concluídos, 4 tarefas concluídas, 0 pendentes e 1 impedimento. Nas Sprints 2, 3 e 4 não entrou dado anotado nessa tabela, então ficou marcado como "Não registrado".
 
 ## 5. ANÁLISE DA VELOCITY
 
 ### 5.1. RESULTADOS DAS SPRINTS
 
-A análise da Velocity apresentou limitações devido à ausência de registros consistentes dos pontos concluídos em cada Sprint.
+Na Sprint 1 tivemos 4 pontos planejados e 4 concluídos. Nessa fase a gente estava focando em organizar o backlog do projeto, em vez de já sair programando as funcionalidades.
 
-Os dados disponíveis no documento original indicam quatro pontos planejados e quatro pontos registrados como concluídos na primeira Sprint. Entretanto, esses valores precisam ser interpretados considerando que o projeto permaneceu concentrado nas atividades de planejamento e organização do backlog, sem implementação técnica das funcionalidades.
+Os números das Sprints seguintes não entraram fechados da mesma forma, então o que aparece aqui parte do que tivemos no começo.
 
 ### 5.2. ANÁLISE DOS RESULTADOS
 
-Não foi possível estabelecer uma comparação confiável da produtividade entre todas as Sprints, pois não houve acompanhamento contínuo dos pontos de história efetivamente concluídos.
+Como não tivemos todos os pontos concluídos anotados em cada Sprint, não dá para fazer uma comparação fechada da velocidade entre elas.
 
-A principal limitação identificada foi a ausência de um método padronizado para registrar a evolução das atividades. Isso dificultou a utilização da Velocity como indicador de desempenho e evidenciou a necessidade de melhorar o acompanhamento das próximas etapas do projeto.
-## 6. ANÁLISE DOS GRÁFICOS DE BURNDOWN
+A gente percebeu que faltou manter um jeito mais contínuo de anotar o andamento das atividades ao longo do tempo, o que ajuda a ver onde dá para deixar o acompanhamento mais organizado nas próximas etapas.
 
-Os gráficos de Burndown foram utilizados como referência para representar a evolução das atividades relacionadas à organização do backlog.
+# 6. ANÁLISE DOS GRÁFICOS DE BURNDOWN
 
-Entretanto, devido à ausência de registros diários das tarefas, não foi possível realizar uma comparação precisa entre o ritmo real de execução e o ritmo ideal de conclusão.
+Os gráficos de Burndown serviram como referência para acompanhar o andamento das atividades de organização do backlog, e não a evolução da implementação do produto.
 
-A análise dos gráficos deve, portanto, considerar as limitações dos registros disponíveis, sem atribuir ao desenvolvimento técnico resultados que não foram alcançados.
+Sem registro diário das tarefas, não dá para comparar o ritmo real de execução com o ritmo ideal dia a dia.
+
+Por isso, a leitura dos gráficos fica focada no que apareceu de registro mesmo, sem tratar organização de backlog como entrega de código ou funcionalidade pronta.
+
 # 7. GARGALOS IDENTIFICADOS DURANTE O DESENVOLVIMENTO
 
 ## 7.1. DIFICULDADES NAS ESTIMATIVAS
 
-A ausência de um acompanhamento sistemático das atividades dificultou a comparação entre o esforço inicialmente previsto e o trabalho efetivamente realizado. A falta de registros detalhados também limitou a precisão das estimativas de produtividade.
+Sem manter um acompanhamento contínuo das atividades ao longo das Sprints, ficou difícil comparar o esforço pensado no início com o que foi feito de fato. Na Sprint 1, os registros giraram em torno da organização do backlog e das 15 User Stories com priorização MoSCoW, mas sem registro constante nas etapas seguintes faltou base para estimar o ritmo real.
+
+Sem um histórico completo e regular do que entrou em cada ciclo, qualquer conta de esforço ou produtividade fica bem mais limitada ao começo do trabalho, sem dar segurança para prever o resto com precisão.
 
 ## 7.2. DEPENDÊNCIA ENTRE FUNCIONALIDADES
 
-Durante a organização do backlog, foram identificadas dependências entre diferentes User Stories. Um exemplo é a recuperação de senha (US03), que depende da estrutura de login (US01) e autenticação (US02).
+Na hora de organizar o backlog, ficou claro que várias User Stories dependem umas das outras, então a ordem de fazer as coisas pesa bastante. A recuperação de senha (US03), por exemplo, depende direto da estrutura de login (US01) e de autenticação (US02) — não faz sentido tocar isso isolado sem essa base pronta.
 
-Também existem dependências entre funcionalidades de busca, interesses, alertas e favoritos.
+Também apareceu ligação entre busca, interesses, alertas e favoritos, já que essas partes se conectam no jeito como o usuário encontra, acompanha e salva coisa no sistema.
 
-Essas relações exigem uma sequência adequada de planejamento, pois alterações ou atrasos em funcionalidades essenciais podem afetar outras partes do produto.
+Na prática, se uma funcionalidade base muda, leva ajuste ou atrasa, isso acaba puxando ou travando outras partes do sistema, o que exige cuidar bem da sequência do planejamento.
 
 ## 7.3. DIFICULDADES TÉCNICAS
 
-O projeto apresenta complexidade técnica moderada, principalmente devido à integração entre funcionalidades, organização das informações e desenvolvimento da interface UI/UX.
+O Concurza tem uma complexidade técnica moderada, principalmente na integração entre funcionalidades, na organização das informações e na parte de UI/UX. Mesmo antes de sair programando tudo, já dá para notar que juntar essas partes pede atenção para manter telas, regras e dados alinhados.
 
-Entretanto, como não houve implementação técnica das funcionalidades, não foi possível avaliar problemas de programação ou desempenho durante a execução.
+Como ainda não houve avanço para a implementação técnica das funcionalidades, não deu para testar nem ver na prática gargalos de código, falhas de integração real ou desempenho no uso. Então, boa parte dessa questão técnica ainda fica no campo do planejamento e da estruturação.
 
 ## 7.4. COMUNICAÇÃO E ORGANIZAÇÃO
 
-A falta de acompanhamento sistemático das tarefas e de registros frequentes sobre seu andamento dificultou a visualização do progresso coletivo.
+Com poucos registros frequentes sobre o andamento das tarefas e sem um acompanhamento mais contínuo, ficou mais difícil ter uma visão clara de como o andamento estava acontecendo. Quando não se anota o progresso com regularidade, fica mais fácil perder o fio do que avançou e do que ficou parado.
 
-Além disso, a ausência de um controle estruturado das atividades limitou a identificação antecipada de atrasos e a distribuição de responsabilidades.
+Além disso, a falta de um controle mais organizado das atividades limitou pegar atrasos mais cedo e deixou a divisão de responsabilidades menos clara ao longo do processo.
 
 # 8. MELHORIAS PROPOSTAS AO PROCESSO
 
-Durante a análise do projeto Concurza, foram identificadas algumas oportunidades de melhoria relacionadas à organização, comunicação e acompanhamento das atividades.
+Olhando para o que aconteceu no Concurza, dá para ajustar algumas coisas na organização, na comunicação e no jeito de acompanhar as tarefas.
 
-| Problema identificado | Melhoria proposta | Resultado esperado |
+| O que apareceu | O que dá para fazer | O que isso ajuda |
 |---|---|---|
-| Ausência de registros frequentes das atividades | Atualizar regularmente as GitHub Issues | Maior visibilidade do andamento das tarefas |
-| Falta de estimativas padronizadas | Definir critérios de estimativa para as User Stories | Melhor previsão do esforço necessário |
-| Acompanhamento limitado das atividades | Realizar reuniões periódicas de acompanhamento | Identificação antecipada de dificuldades |
-| Falta de histórico detalhado das tarefas | Registrar atividades planejadas e concluídas por Sprint | Maior confiabilidade na análise de desempenho |
+| Atualização irregular das tarefas | Manter as GitHub Issues atualizadas com frequência | Deixar claro o que está andando |
+| Estimativas sem critério fixo | Combinar um jeito padrão de estimar as User Stories | Ter uma ideia mais realista do esforço |
+| Acompanhamento meio solto | Fazer reuniões rápidas e periódicas de alinhamento | Pegar enroscos antes de virarem bola de neve |
+| Falta de histórico por Sprint | Anotar o que entrou e o que saiu em cada Sprint | Ter base para olhar a evolução depois |
 
-As melhorias apresentadas têm como objetivo aprimorar a organização e o gerenciamento do projeto em futuras etapas.
+Essas ideias são caminhos para tocar as próximas etapas de forma mais organizada.
 
-É importante destacar que essas ações representam propostas de melhoria, não mudanças efetivamente aplicadas e mensuradas durante o desenvolvimento do Concurza.
+Por enquanto, ficam como sugestões para o processo, e não como mudanças já aplicadas ou medidas no que foi feito até aqui no Concurza.
 
 # 9. ANÁLISE DO IMPACTO DAS MELHORIAS
 
 ## 9.1. COMPARAÇÃO DOS RESULTADOS
 
-Como as melhorias identificadas não foram acompanhadas por uma nova etapa de desenvolvimento com coleta de métricas, não foi possível mensurar quantitativamente seus impactos.
+Não existe comparação de números antes e depois porque o projeto não passou por uma nova etapa de desenvolvimento medindo resultados após essas sugestões. Sem dados novos coletados na prática, não dá para mostrar ganho quantitativo.
 
 ## 9.2. ANÁLISE
 
-A análise permitiu identificar oportunidades de melhoria na organização e no acompanhamento do projeto.
+O que ficou claro nessa etapa foi onde o processo pode ganhar mais organização e visibilidade, como atualizar o GitHub com frequência, padronizar estimativas e alinhar melhor o andamento.
 
-A adoção de registros frequentes no GitHub, estimativas padronizadas e reuniões periódicas poderia proporcionar maior controle sobre as atividades, facilitando a identificação de atrasos e a avaliação do desempenho da equipe.
+Essas anotações servem como direcionamento para o que vier pela frente, e não como resultado comprovado por métricas no estágio atual.
 
-As melhorias representam recomendações para futuras etapas do projeto, não resultados quantitativos já comprovados.
 # 10. RELATÓRIO DE QUALIDADE DO PROCESSO
 
 ## 10.1. CRITÉRIOS AVALIADOS
 
-| Critério | Aspecto avaliado | Avaliação |
+| Critério | O que foi olhado | Situação |
 |---|---|---|
-| Planejamento | Organização das atividades e User Stories | Adequado |
-| Produtividade | Conclusão de atividades planejadas | Dados insuficientes |
-| Acompanhamento | Registro da evolução das tarefas | Insuficiente |
-| Comunicação | Alinhamento entre integrantes | Necessita melhoria |
-| Qualidade | Critérios de aceitação e priorização | Adequado |
+| Planejamento | Organização das tarefas e User Stories | Adequado |
+| Produtividade | Entrega do que entrou no plano | Dados insuficientes |
+| Acompanhamento | Registro de como as tarefas avançaram | Insuficiente |
+| Comunicação | Alinhamento entre quem participou | Precisa melhorar |
+| Qualidade | Critérios de aceitação e prioridades | Adequado |
 
 ## 10.2. AVALIAÇÃO GERAL
 
-O processo de planejamento do Concurza apresentou resultados positivos na definição do produto, identificação dos usuários, levantamento de requisitos e organização das User Stories.
+A parte de planejamento do Concurza funcionou bem para definir o produto, entender quem usa, levantar requisitos e organizar as User Stories.
 
-A utilização do GitHub e da técnica MoSCoW contribuiu para estruturar o backlog e estabelecer prioridades. Além disso, a identificação das dependências entre funcionalidades permitiu compreender melhor a organização necessária para uma futura implementação.
+Usar o GitHub e a priorização MoSCoW ajudou a montar o backlog e deixar as prioridades mais claras. Mapear as dependências entre as funções também ajudou a enxergar a ordem certa caso o código avance depois.
 
-Por outro lado, a ausência de acompanhamento sistemático das tarefas e de registros consistentes das métricas prejudicou a avaliação quantitativa do desempenho da equipe.
+Por outro lado, sem acompanhamento contínuo das tarefas e sem registro regular de métricas, não dá para medir números de desempenho com firmeza.
 
-Conclui-se que o projeto apresentou uma boa estruturação inicial, mas necessita aprimorar seus mecanismos de acompanhamento, comunicação e controle para futuras etapas de desenvolvimento.
+No geral, ficou uma base boa de planejamento, mas ainda falta ajustar o acompanhamento, a comunicação e o controle das tarefas para as próximas etapas.
+
 # 11. CONCLUSÃO
 
-O desenvolvimento do projeto Concurza permitiu estruturar uma proposta de plataforma voltada à centralização de informações sobre concursos públicos, considerando as necessidades de diferentes perfis de usuários.
+Com o Concurza, deu para organizar a proposta de uma plataforma para reunir informações de concursos públicos, olhando para diferentes tipos de usuário.
 
-Durante o processo, foram definidos o escopo do produto, as personas, os stakeholders, as User Stories, os critérios de aceitação e as prioridades por meio da técnica MoSCoW.
+Nesse processo, foram montados o escopo, as personas, os stakeholders, as User Stories, os critérios de aceitação e as prioridades com MoSCoW.
 
-A utilização do GitHub contribuiu para a organização e documentação do backlog, permitindo visualizar as funcionalidades previstas e suas dependências.
+O GitHub ajudou a deixar o backlog organizado e documentado, facilitando ver o que foi previsto e como as funções se conectam.
 
-Entretanto, foram identificadas limitações no acompanhamento das atividades, principalmente pela ausência de registros sistemáticos de métricas e da evolução das tarefas durante as Sprints.
+Mesmo assim, apareceram limites no acompanhamento das atividades, principalmente pela falta de registro contínuo de métricas e do andamento das tarefas nas Sprints.
 
-A análise demonstra que, embora o planejamento inicial tenha sido estruturado, existem oportunidades de melhoria no controle do processo e na comunicação da equipe.
+O que fica é que a estrutura inicial saiu bem montada, mas ainda pede mais rotina para acompanhar o progresso e alinhar o trabalho.
 
-Dessa forma, o projeto deixa como aprendizado a importância de combinar um bom planejamento com mecanismos contínuos de acompanhamento e avaliação de qualidade.
-
+Para seguir adiante, o principal aprendizado é juntar um planejamento bem feito com um jeito constante de acompanhar o andamento e revisar o que está sendo entregue.
 # 12. CHECKLIST DE VALIDAÇÃO
 
 - [ ] Métricas coletadas ao longo das Sprints.
